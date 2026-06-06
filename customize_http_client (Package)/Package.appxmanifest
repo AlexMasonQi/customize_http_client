@@ -5,18 +5,17 @@
   xmlns:mp="http://schemas.microsoft.com/appx/2014/phone/manifest"
   xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
   xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
-  xmlns:systemai="http://schemas.microsoft.com/appx/manifest/systemai/windows10"
-  IgnorableNamespaces="uap rescap systemai">
+  IgnorableNamespaces="uap rescap">
 
   <Identity
     Name="8a4c95a9-5074-4047-849b-3defe2e31d41"
-    Publisher="CN=xushi"
-    Version="1.0.0.0" />
+    Publisher="CN=Alex"
+    Version="1.0.2.0" />
 
   <mp:PhoneIdentity PhoneProductId="8a4c95a9-5074-4047-849b-3defe2e31d41" PhonePublisherId="00000000-0000-0000-0000-000000000000"/>
 
   <Properties>
-    <DisplayName>customize_http_client (Package)</DisplayName>
+    <DisplayName>Forge API HTTP Client</DisplayName>
     <PublisherDisplayName>xushi</PublisherDisplayName>
     <Logo>Images\StoreLogo.png</Logo>
   </Properties>
@@ -35,8 +34,8 @@
       Executable="$targetnametoken$.exe"
       EntryPoint="$targetentrypoint$">
       <uap:VisualElements
-        DisplayName="customize_http_client (Package)"
-        Description="customize_http_client (Package)"
+        DisplayName="Forge API HTTP Client"
+        Description="A WinUI HTTP client for composing, sending, and inspecting API requests."
         BackgroundColor="transparent"
         Square150x150Logo="Images\Square150x150Logo.png"
         Square44x44Logo="Images\Square44x44Logo.png">
@@ -48,6 +47,5 @@
 
   <Capabilities>
     <rescap:Capability Name="runFullTrust" />
-    <systemai:Capability Name="systemAIModels"/>
   </Capabilities>
 </Package>
